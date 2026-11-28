@@ -1,2 +1,3 @@
 # Alpha-Network_Windows
 Real-time Network Monitoring
+Alpha Network is proprietary beta software. Scan and view all devices on your ntwork. Use at your own risk. | Beta Software | A360Z Stack[r] is proprietary beta software provided "AS IS" for testing and evaluation purposes. Features and functionality are subject to change without notice. A360Z does not guarantee the security, availability, or integrity of user data or connected networks. Users are responsible for securing their own devices, accounts, networks, and information. To the maximum extent permitted by law, A360Z disclaims warranties and liability for data loss, unauthorized access, service interruptions, or damages arising from use of the application. Use at your own risk. | Beta Software | A360Z
